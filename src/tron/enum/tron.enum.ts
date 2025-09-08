@@ -1,0 +1,4 @@
+export enum EContractType {
+  'SYSTEM_CONTRACT_TRANSACTION' = 1,
+  'SMART_CONTRACT_TRANSACTION' = 31,
+}
